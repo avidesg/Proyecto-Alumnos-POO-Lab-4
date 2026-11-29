@@ -1,30 +1,28 @@
 
 package edu.ufg.lab4.alumnos.base;
 
-import java.util.ArrayList;
-import java.util.Collections;
-import java.util.List;
-
 public class Lab4AlumnosBase {
 
     public static void main(String[] args) {
 
-        List<Alumno> alumnos = new ArrayList<>();
+        Alumno alumno1 = new Alumno(
+                "002", "Carlos", "Zapata", 20,
+                "Sistemas", 8.5, 2024);
 
-        alumnos.add(new Alumno("003", "Carlos", "Zapata", 20, "Sistemas", 8.5, 2024));
-        alumnos.add(new Alumno("001", "Ana", "Alvarado", 21, "Software", 9.2, 2023));
-        alumnos.add(new Alumno("002", "Luis", "Hernandez", 22, "Datos", 7.8, 2022));
+        Alumno alumno2 = new Alumno(
+                "001", "Ana", "Alvarado", 21,
+                "Software", 9.2, 2023);
 
-        System.out.println("ORDEN POR CARNET");
-        Collections.sort(alumnos, new ComparadorCarnet());
-        alumnos.forEach(System.out::println);
+        System.out.println("COMPARACION POR CARNET");
+        System.out.println(
+                ComparadoresAlumno.POR_CARNET.compare(alumno1, alumno2));
 
-        System.out.println("\nORDEN POR APELLIDO");
-        Collections.sort(alumnos, new ComparadorApellido());
-        alumnos.forEach(System.out::println);
+        System.out.println("\nCOMPARACION POR APELLIDO");
+        System.out.println(
+                ComparadoresAlumno.POR_APELLIDO.compare(alumno1, alumno2));
 
-        System.out.println("\nORDEN POR PROMEDIO");
-        Collections.sort(alumnos, new ComparadorPromedio());
-        alumnos.forEach(System.out::println);
+        System.out.println("\nCOMPARACION POR PROMEDIO");
+        System.out.println(
+                ComparadoresAlumno.POR_PROMEDIO.compare(alumno1, alumno2));
     }
 }
