@@ -1,3 +1,5 @@
-edu\ufg\lab4\alumnos\base\ComparadorCarnet.class
-edu\ufg\lab4\alumnos\base\ComparadorPromedio.class
-edu\ufg\lab4\alumnos\base\ComparadorApellido.class
+edu\ufg\lab4\alumnos\base\Ordenamiento.class
+edu\ufg\lab4\alumnos\base\ExcelReader.class
+edu\ufg\lab4\alumnos\base\ComparadoresAlumno.class
+edu\ufg\lab4\alumnos\base\Lab4AlumnosBase.class
+edu\ufg\lab4\alumnos\base\Alumno.class
