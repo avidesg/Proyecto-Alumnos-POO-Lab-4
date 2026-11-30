@@ -10,4 +10,13 @@
         <maven.compiler.release>26</maven.compiler.release>
         <exec.mainClass>edu.ufg.lab4.alumnos.base.Lab4AlumnosBase</exec.mainClass>
     </properties>
+    <!-- Apache POI para leer archivos Excel -->
+        <dependencies>
+            <dependency>
+            <groupId>org.apache.poi</groupId>
+            <artifactId>poi-ooxml</artifactId>
+            <version>5.2.5</version>
+        </dependency>
+    </dependencies>
+
 </project>
